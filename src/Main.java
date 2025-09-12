@@ -68,7 +68,7 @@ class Main {
               inventory.showItems(inventory.getSortedByName());
               break;
             case "3":
-              inventory.showItems(); // без сортировки
+              inventory.showItems();
               break;
             default:
               System.out.println("Неверный ввод, показываю без сортировки.");
@@ -79,7 +79,7 @@ class Main {
         case "3":
           System.out.println("Введите номер предмета:");
           int index = Integer.parseInt(scanner.nextLine());
-          inventory.removeItem(index - 1); // -1, потому что выводим с 1
+          inventory.removeItem(index - 1);
           break;
 
         case "4":
