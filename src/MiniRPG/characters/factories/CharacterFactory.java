@@ -1,0 +1,7 @@
+package MiniRPG.characters.factories;
+
+import MiniRPG.characters.Character;
+
+public abstract class CharacterFactory {
+  public abstract Character createCharacter(String name);
+}
